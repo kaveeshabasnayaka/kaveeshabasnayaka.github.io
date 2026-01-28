@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaveesha Basnayaka | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+    body {
+      background-color: #0f0f0f; /* black */
+      color: #cfcfcf; /* ash letters */
+      line-height: 1.6;
+    }
+
+    a { color: #9e9e9e; text-decoration: none; }
+    a:hover { color: #ffffff; }
+
+    header {
+      padding: 60px 10%;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #ffffff;
+    }
+
+    header p {
+      margin-top: 10px;
+      max-width: 700px;
+      color: #b5b5b5;
+    }
+
+    section {
+      padding: 60px 10%;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: #ffffff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #181818; /* ash-black */
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    ul { list-style: none; }
+    ul li::before {
+      content: "▹";
+      color: #9e9e9e;
+      margin-right: 8px;
+    }
+
+    footer {
+      padding: 40px 10%;
+      text-align: center;
+      color: #8a8a8a;
+    }
+
+    .contact a {
+      display: block;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:30px;">
+    <img src="profile.jpg" alt="Kaveesha Basnayaka profile photo" style="width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid #2a2a2a;" />
+    <div>
+      <h1>Kaveesha Basnayaka</h1>
+      <h3>IT Undergraduate | Full-Stack Developer</h3>
+      <p>
+        Enthusiastic IT undergraduate and full-stack developer with hands-on experience in
+        MERN stack, RESTful API development, database design, and scalable application
+        development. Strong foundation in OOP, Agile methodologies, and JWT-based
+        authentication. Actively seeking internship or junior software engineer opportunities.
+      </p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>Technical Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Frontend</h3>
+      <p>HTML, CSS, JavaScript, React.js</p>
+    </div>
+    <div class="card">
+      <h3>Backend</h3>
+      <p>Node.js, Express.js, Java, Spring Boot, Python, PHP</p>
+    </div>
+    <div class="card">
+      <h3>Databases</h3>
+      <p>MySQL, MongoDB, SQL</p>
+    </div>
+    <div class="card">
+      <h3>Tools</h3>
+      <p>Git, GitHub, VS Code, Postman, Figma</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>ShareMyRide</h3>
+      <p>Mobile app for sharing driver locations with passengers.</p>
+      <p><strong>Tech:</strong> React Native, Node.js, MongoDB</p>
+      <a href="https://github.com/ShareMyRide" target="_blank">View on GitHub</a>
+    </div>
+    <div class="card">
+      <h3>SmartResume</h3>
+      <p>Web app to build, preview, and download resumes.</p>
+      <p><strong>Tech:</strong> React.js, Spring Boot, MySQL</p>
+      <a href="https://github.com/kaveeshabasnayaka/SmartResume" target="_blank">View on GitHub</a>
+    </div>
+    <div class="card">
+      <h3>UniSpark</h3>
+      <p>Simple university web platform similar to VLE.</p>
+      <p><strong>Tech:</strong> HTML, Node.js, MongoDB</p>
+      <a href="https://github.com/SGopinath89/IT22342024UniSpark" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <h3>BSc (Hons) Information Technology</h3>
+    <p><strong>University of Jaffna</strong> (2022 – Present)</p>
+    <p>GPA: 3.7</p>
+    <p>Relevant Coursework: Data Structures, Database Systems, Software Engineering, Web Development, Machine Learning</p>
+    <hr style="border:0;border-top:1px solid #2a2a2a;margin:20px 0;">
+    <h3>G.C.E. Advanced Level</h3>
+    <p><strong>Eheliyagoda Central College</strong></p>
+    <p>Stream: Mathematics, Physics, Chemistry</p>
+    <hr style="border:0;border-top:1px solid #2a2a2a;margin:20px 0;">
+    <h3>G.C.E. Ordinary Level</h3>
+    <p><strong>Eheliyagoda Central College</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications & Achievements</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>MongoDB Data Modeling Path</h3>
+      <p>MongoDB University</p>
+    </div>
+    <div class="card">
+      <h3>Cisco Networking Academy</h3>
+      <p>Networking & IT Essentials</p>
+    </div>
+    <div class="card">
+      <h3>University Faculty Award</h3>
+      <p>Academic Excellence Recognition</p>
+    </div>
+    <div class="card">
+      <h3>Diploma in English</h3>
+      <p>Britishway English Academy</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Soft Skills</h2>
+  <div class="card">
+    <ul>
+      <li>Problem Solving & Analytical Thinking</li>
+      <li>Team Collaboration & Communication</li>
+      <li>Adaptability & Willingness to Learn</li>
+      <li>Time Management</li>
+      <li>Creative Thinking</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Final Year Research</h2>
+  <div class="card">
+    <h3>Machine Learning Model for Solving a Real-World Problem</h3>
+    <p>
+      Final year undergraduate research focused on building and evaluating a machine
+      learning model to address a real-world problem. The study involves data collection,
+      preprocessing, feature selection, model training, evaluation, and performance
+      optimization using modern machine learning techniques.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>English</h3>
+      <p>Fluent</p>
+    </div>
+    <div class="card">
+      <h3>Sinhala</h3>
+      <p>Native</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card contact">
+    <a href="mailto:kaveeshabasnayaka9@gmail.com">kaveeshabasnayaka9@gmail.com</a>
+    <a href="https://github.com/kaveeshabasnayaka" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/kaveesha-basnayaka-68954a295/" target="_blank">LinkedIn</a>
+    <p>📍 Avissawella, Colombo, Sri Lanka</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Kaveesha Basnayaka | Dark Portfolio</p>
+</footer>
+
+</body>
+</html>
